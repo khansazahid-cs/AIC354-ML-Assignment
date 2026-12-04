@@ -2,11 +2,10 @@
 
 **Course:** Machine Learning Fundamentals (AIC354)
 **Institution:** COMSATS University Islamabad, Sahiwal Campus
-**Programme:** SP24 BCS
 **Author:** Khansa Zahid (SP24-BCS-045)
 **Assignment:** No. 3, Implementation and Evaluation of Machine Learning Algorithms
 
-[LinkedIn](https://www.linkedin.com/in/khansa-zahid-a09445309/) | [GitHub](https://github.com/khansazahidcs-crypto)
+[LinkedIn](https://www.linkedin.com/in/khansa-zahid-a09445309/) | [GitHub](https://github.com/khansazahid-cs)
 
 ## Repository Structure
 
